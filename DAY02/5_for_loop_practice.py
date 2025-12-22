@@ -30,3 +30,4 @@ for i in range(1,11):
         print(f'answer의 변화 : {answer}')
         
 print(answer)
+
